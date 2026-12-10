@@ -1,0 +1,37 @@
+Davinci-Searcher
+
+This distribution includes code derived from InternScience/Agents-A1,
+https://github.com/InternScience/Agents-A1, under Apache License 2.0.
+The source checkout was based on commit
+9350f2bbd8c71cd49339a1c0862eb8df70ddbe3b and included local evaluation adaptations.
+Those adaptations are part of this release; the upstream commit alone does not
+describe the entire evaluated harness.
+
+Primary source mapping:
+  evaluation/Search/inference/*       -> inference/*
+  evaluation/Search/runner_common.py  -> inference/common.py
+  evaluation/Search/run_generation.py -> inference/run_inference.py
+  evaluation/Search/run_evaluation.py -> eval/run_evaluation.py
+
+The project-specific BrowseComp-Plus HTTP service, frozen subset preparation
+helper, and regression tests are included with portable imports. The public
+release adds a corpus index builder, generic dataset conversion, saved-trajectory
+scoring, examples, service configuration, and documentation.
+
+Modified files: the mapped Python modules use package-relative imports and local
+configuration. Public runners add automatic dataset sizing, optional gold answers
+for inference, Pass@1 evaluation, strict tokenizer counting, and resume manifests.
+The page summarizer uses normal TLS certificate verification. Concurrent questions
+receive their own agent instance. Prompts, tools, retry selection and SC@5 voting
+are inherited from the local source harness.
+
+Legacy dated deployment wrappers and the alternative dataset-specific judger
+were not copied: the included eval/ entrypoints consistently use the explicit
+answer SC@5 protocol. No private endpoint configuration, API keys, production
+datasets, trajectories, or model weights are included in this code distribution.
+
+The layout and tutorial organization were inspired by ekonwang/GeoVista,
+https://github.com/ekonwang/GeoVista. No GeoVista code or visual assets were copied.
+
+Model weights and external datasets are distributed separately and retain their
+respective license terms. See LICENSE for the code license.
