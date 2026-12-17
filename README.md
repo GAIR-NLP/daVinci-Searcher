@@ -1,12 +1,23 @@
-# Davinci-Searcher
+<h1 align="center">daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently</h1>
 
-Inference and evaluation code for **davinciSearcher-35B**, an agentic search model
-based on Qwen3.5-35B-A3B. The agent searches for evidence, reads pages, executes
-Python through SandboxFusion, and returns a final answer with its full trajectory.
+<p align="center">
+  <img src="https://img.shields.io/badge/arXiv-Pending-lightgrey?logo=arxiv" alt="arXiv link pending">
+  <a href="https://huggingface.co/LibraTree/davinciSearcher-35B"><img src="https://img.shields.io/badge/Model-davinciSearcher--35B-6f42c1?logo=huggingface" alt="davinciSearcher-35B model on Hugging Face"></a>
+  <a href="https://huggingface.co/datasets/LibraTree/davinciSearcher-Trajectory-2K"><img src="https://img.shields.io/badge/Dataset-davinciSearcher--Trajectory--2K-0969da?logo=huggingface" alt="davinciSearcher-Trajectory-2K dataset on Hugging Face"></a>
+</p>
 
-This release packages the Agents-A1 Search harness and the project-specific
-evaluation protocols into a standalone repository. Model weights are distributed
-separately in Hugging Face format.
+<p align="center">
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#inference-and-evaluation">Inference and Evaluation</a> ·
+  <a href="#benchmarks">Benchmarks</a>
+</p>
+
+**daVinci-Searcher** uses supervised fine-tuning on just **2,000 curated trajectories**
+to train deep research agents. The training pipeline synthesizes verifiable
+multi-entity questions from Wikidata and filters out repetitive reasoning in
+teacher trajectories. The 35B agent, based on Qwen3.5-35B-A3B, scores **66.4%** on
+BrowseComp and **60.8%** on BrowseComp-zh, with a **62.8%** macro average across
+six research benchmarks.
 
 ## Quick Start
 
