@@ -1,7 +1,7 @@
 <h1 align="center">daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-Pending-lightgrey?logo=arxiv" alt="arXiv link pending">
+  <a href="https://arxiv.org/abs/2612.29038"><img src="https://img.shields.io/badge/arXiv-2612.29038-b31b1b?logo=arxiv" alt="arXiv:2612.29038"></a>
   <a href="https://huggingface.co/LibraTree/davinciSearcher-35B"><img src="https://img.shields.io/badge/Model-davinciSearcher--35B-6f42c1?logo=huggingface" alt="davinciSearcher-35B model on Hugging Face"></a>
   <a href="https://huggingface.co/datasets/LibraTree/davinciSearcher-Trajectory-2K"><img src="https://img.shields.io/badge/Dataset-davinciSearcher--Trajectory--2K-0969da?logo=huggingface" alt="davinciSearcher-Trajectory-2K dataset on Hugging Face"></a>
 </p>
@@ -9,7 +9,8 @@
 <p align="center">
   <a href="#quick-start">Quick Start</a> ·
   <a href="#inference-and-evaluation">Inference and Evaluation</a> ·
-  <a href="#benchmarks">Benchmarks</a>
+  <a href="#benchmarks">Benchmarks</a> ·
+  <a href="#citation">Citation</a>
 </p>
 
 **daVinci-Searcher** uses supervised fine-tuning on just **2,000 curated trajectories**
@@ -229,3 +230,17 @@ uses [SandboxFusion](https://github.com/bytedance/SandboxFusion).
 Code is provided under [Apache-2.0](LICENSE). See [NOTICE](NOTICE) for source
 provenance and release adaptations. Model weights and benchmark datasets retain
 their respective licenses.
+
+## Citation
+
+```bibtex
+@misc{wang2026davincisearcherelicitingdeepresearch,
+  title={daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently},
+  author={Yikun Wang and Zhen Huang and Xuefeng Li and Chenglin Li and Shijie Xia and Pengfei Liu},
+  year={2026},
+  eprint={2612.29038},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2612.29038},
+}
+```
